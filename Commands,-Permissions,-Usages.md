@@ -36,7 +36,7 @@ Will be updating once I have sleep.
 * ClearAll : /clearall : "Xiavic.clear"
 * ClearOthers : /clear <target> : "Xiavic.clear.others"
 * ClearAllOthers : /clearall <target> : "Xiavic.clear.others"
-* ConfigUpdate : /back : "Xiavic.config.update"
+* ConfigUpdate : /coreconfigupdate(/ccu) : "Xiavic.config.update"
 * ExtinguishOthers : /back : "Xiavic.extinguishothers"
 * Feed : /back : "Xiavic.feed"
 * FeedOthers : /back : "Xiavic.feed.others"
@@ -61,24 +61,24 @@ Will be updating once I have sleep.
 * Tppos : /back : "Xiavic.staff.tppos"
 * Walkspeed : /back : "Xiavic.staff.walkspeed"
 * Weather : /back : "Xiavic.weather"
-* WeatherClear : /back : "Xiavic.weather.clear"
-* WeatherRain : /back : "Xiavic.weather.rain"
-* WeatherStorm : "Xiavic.weather.storm"
-* Whois : /back : "Xiavic.staff.whois"
+* WeatherClear : /weather clear : "Xiavic.weather.clear"
+* WeatherRain : /weather rain : "Xiavic.weather.rain"
+* WeatherStorm : /weather storm : "Xiavic.weather.storm"
+* Whois : /whois <target> : "Xiavic.staff.whois"
 
 ***
 
 ### Fun
-* Argh : /back : "Xiavic.fun.argh"
-* Pony : /back : "Xiavic.fun.pony"
-* Website : /back : "Xiavic.links.website"
-* Forums : /back : "Xiavic.links.forums"
-* Discord : /back : "Xiavic.links.discord"
-* Twitter : /back : "Xiavic.links.twitter"
-* Youtube : /back : "Xiavic.links.youtube"
+* Argh : /argh : "Xiavic.fun.argh"
+* Pony : /pony : "Xiavic.fun.pony"
+* Website : /website : "Xiavic.links.website"
+* Forums : /forums : "Xiavic.links.forums"
+* Discord : /discord : "Xiavic.links.discord"
+* Twitter : /twitter : "Xiavic.links.twitter"
+* Youtube : /youtube : "Xiavic.links.youtube"
 
 ***
 
 ### Cheats
-* CheatExp : /back : "Xiavic.cheat.exp"
-* CheatArmor : /back : "Xiavic.cheat.armor"
+* CheatExp : /cheatexp : "Xiavic.cheat.exp"
+* CheatArmor : /cheatarmor : "Xiavic.cheat.armor"
