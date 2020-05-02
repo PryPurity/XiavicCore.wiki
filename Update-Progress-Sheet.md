@@ -7,6 +7,7 @@
 * March 23rd - 10%
 * April 11th - 17%
 * April 27th - 22%
+* May 2nd - 29%
 *
 *
 *
